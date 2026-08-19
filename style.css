@@ -1,0 +1,180 @@
+/* ---------- PAGE LAYOUT ---------- */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: white;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* ---------- SHARED CARD STYLE ---------- */
+
+.page-one,
+.question-one,
+.question-two {
+
+    width: min(500px, 90vw);
+
+    box-sizing: border-box;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    background: white;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+
+/* ---------- PAGE 1 ---------- */
+
+.page-one {
+    display: block;
+}
+
+.page-one h1 {
+    font-size: 34px;
+}
+
+.page-one p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ---------- QUESTION 1 ---------- */
+
+.question-one {
+    display: none;
+}
+
+.question-one h2 {
+    font-size: 32px;
+}
+
+.question-one p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ---------- QUESTION 2 ---------- */
+
+.question-two {
+    display: none;
+}
+
+.question-two h2 {
+    font-size: 32px;
+}
+
+.question-two p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+/* ---------- QUESTION 3 ---------- */
+
+.question-three {
+
+    display: none;
+
+    width: min(500px, 90vw);
+
+    box-sizing: border-box;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    background: white;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+.question-three h2 {
+    font-size: 32px;
+}
+
+.question-three p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ---------- BUTTONS ---------- */
+
+button {
+
+    display: block;
+
+    width: 100%;
+
+    margin: 15px 0;
+
+    padding: 18px;
+
+    font-size: 17px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    background: #18A999;
+
+    color: white;
+
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+
+    transform: scale(1.03);
+
+}
+/* ---------- FINAL PAGE ---------- */
+
+.final-page {
+
+    display: none;
+
+    width: min(500px, 90vw);
+
+    box-sizing: border-box;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    background: white;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+.final-page h2 {
+
+    font-size: 32px;
+
+}
+
+.final-page p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+}
